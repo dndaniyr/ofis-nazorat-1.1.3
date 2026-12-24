@@ -1,0 +1,11 @@
+et_xmlfile==2.0.0
+flatbuffers==26.12.11
+numpy==2.5.5
+onnxruntime-directml==1.24.4; sys_platform == "win32"
+onnxruntime==1.24.4; sys_platform != "win32"
+opencv-python-headless==4.14.0.94
+openpyxl==3.1.5
+packaging==26.4
+protobuf==7.37.1
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1

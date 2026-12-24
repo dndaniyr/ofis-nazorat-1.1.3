@@ -1,0 +1,190 @@
+﻿# Header, don't edit
+NLF v6
+# Language ID
+1091
+# Font and size - dash (-) means default
+-
+-
+# Codepage - dash (-) means ASCII code page
+1252
+# RTL - anything else than RTL means LTR
+-
+# Translation by Emil Garipov [emil.garipov@gmail.com], corrected for Ofis Nazorat
+# ^Branding
+Nullsoft Install System %s
+# ^SetupCaption
+$(^Name) - o'rnatish
+# ^UninstallCaption
+$(^Name) - o'chirish
+# ^LicenseSubCaption
+: Litsenziya kelishuvi
+# ^ComponentsSubCaption
+: O'rnatish parametrlari 
+# ^DirSubCaption
+: O'rnatish papkasi
+# ^InstallingSubCaption
+: Fayllar ko'chirilmoqda
+# ^CompletedSubCaption
+: Tugadi
+# ^UnComponentsSubCaption
+: O'chirish parametrlari
+# ^UnDirSubCaption
+: O'chirish papkasi
+# ^ConfirmSubCaption
+: Tasdiqlash
+# ^UninstallingSubCaption
+: Fayllarni o'chirish
+# ^UnCompletedSubCaption
+: Tugadi
+# ^BackBtn
+< &Orqaga
+# ^NextBtn
+&Oldinga >
+# ^AgreeBtn
+&Qabul qilaman
+# ^AcceptBtn
+Men &kelishuv shartlarini qabul qilaman
+# ^DontAcceptBtn
+Men &kelishuv shartlarini qabul qilmayman
+# ^InstallBtn
+&O'rnatish
+# ^UninstallBtn
+&O'chirish
+# ^CancelBtn
+Bekor qilish
+# ^CloseBtn
+&Yopish
+# ^BrowseBtn
+&Tanlash...
+# ^ShowDetailsBtn
+&Tafsilotlar
+# ^ClickNext
+Davom etish uchun 'Oldinga' tugmasini bosing.
+# ^ClickInstall
+Boshlash uchun 'O'rnatish' tugmasini bosing.
+# ^ClickUninstall
+Boshlash uchun 'O'chirish' tugmasini bosing.
+# ^Name
+Nomi
+# ^Completed
+Tayyor
+# ^LicenseText
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz 'Qabul qilaman' tugmasini bosing.
+# ^LicenseTextCB
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz bayroqchani joylashtiring. $_CLICK
+# ^LicenseTextRB
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz quyida taklif etilganlardan birinchi variantni tanlang. $_CLICK
+# ^UnLicenseText
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz 'Qabul qilaman' tugmasini bosing.
+# ^UnLicenseTextCB
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz bayroqchani joylashtiring. $_CLICK
+# ^UnLicenseTextRB
+$(^NameDA)ni o'rnatishdan oldin litsenziya kelishuvi bilan tanishib oling. Kelishuv shartlarini qabul qilsangiz quyida taklif etilganlardan birinchi variantni tanlang. $_CLICK
+# ^Custom
+Tanlab o'rnatish
+# ^ComponentsText
+O'rnatish uchun komponentlarni tanlang. $_CLICK
+# ^ComponentsSubText1
+O'rnatish jarayonini tanlang:
+# ^ComponentsSubText2_NoInstTypes
+O'rnatish uchun dastur komponentlarini tanlang:
+# ^ComponentsSubText2
+Yoki qo'shimcha komponentlarni tanlang:
+# ^UnComponentsText
+O'chirish uchun dastur komponentlarini tanlang. $_CLICK
+# ^UnComponentsSubText1
+O'chirish jarayonini tanlang:
+# ^UnComponentsSubText2_NoInstTypes
+O'chirish uchun dastur komponentlarini tanlang:
+# ^UnComponentsSubText2
+Yoki o'chirish uchun qo'shimcha komponentlarni tanlang:
+# ^DirText
+$(^NameDA) quyidagi papkaga o'rnatiladi. Boshqa papkani tanlash uchun 'Tanlash' tugmasini bosing. $_CLICK
+# ^DirSubText
+O'rnatish papkasi
+# ^DirBrowseText
+$(^NameDA) o'rnatiladigan papkani tanlang:
+# ^UnDirText
+$(^NameDA) quyidagi papkadan o'chiriladi. Boshqa papkani tanlash uchun 'Tanlash' tugmasini bosing. $_CLICK
+# ^UnDirSubText
+""
+# ^UnDirBrowseText
+$(^NameDA) o'chiriladigan papkani tanlang:
+# ^SpaceAvailable
+"Diskda bo'sh joy: "
+# ^SpaceRequired
+"Kerakli joy: "
+# ^UninstallingText
+$(^NameDA) kompyuteringizdan o'chiriladi. $_CLICK
+# ^UninstallingSubText
+O'chiriladigan papka:
+# ^FileError
+Faylni yozib bo'lmadi:\r\n\r\n$0\r\n\r\nDastur ochiq bo'lsa, uni yoping.\r\n\r\nTo'xtatish - o'rnatishni to'xtatish,\r\nTakrorlash - qayta urinish,\r\nE'tibor bermaslik - bu faylni o'tkazib yuborish.
+# ^FileError_NoIgnore
+Faylni yozib bo'lmadi:\r\n\r\n$0\r\n\r\nDastur ochiq bo'lsa, uni yoping.\r\n\r\nTakrorlash - qayta urinish,\r\nBekor qilish - o'rnatishni to'xtatish.
+# ^CantWrite
+"Yozib bo'lmadi: "
+# ^CopyFailed
+Nusxa olishda xato
+# ^CopyTo
+"Nusxa olish: "
+# ^Registering
+"Ro'yxatga olish: "
+# ^Unregistering
+"Ro'yxatdan chiqarish: "
+# ^SymbolNotFound
+"Simvol topilmadi: "
+# ^CouldNotLoad
+"Yuklab bo'lmadi: "
+# ^CreateFolder
+"Papkani yaratish: "
+# ^CreateShortcut
+"Yorliq yaratish: "
+# ^CreatedUninstaller
+"O'chirish dasturi yaratildi: "
+# ^Delete
+"Faylni o'chirish: "
+# ^DeleteOnReboot
+"Kompyuter qayta yonganda o'chiriladi: "
+# ^ErrorCreatingShortcut
+"Yorliq yaratishda xato: "
+# ^ErrorCreating
+"Yaratishda xato: "
+# ^ErrorDecompressing
+Faylni ochishda xato! O'rnatuvchi fayl buzilgan bo'lishi mumkin.
+# ^ErrorRegistering
+DLL ro'yxatga olinmadi
+# ^ExecShell
+"Buyruqni bajarish: "
+# ^Exec
+"Bajarish: "
+# ^Extract
+"Chiqarish: "
+# ^ErrorWriting
+"Chiqarish: fayl yozishda xato "
+# ^InvalidOpcode
+O'rnatuvchi fayl buzilgan: noto'g'ri kod
+# ^NoOLE
+"OLE yo'q: "
+# ^OutputFolder
+"Papka: "
+# ^RemoveFolder
+"Papkani o'chirish: "
+# ^RenameOnReboot
+"Kompyuter qayta yonganda nomi o'zgaradi: "
+# ^Rename
+"Nomini o'zgartirish: "
+# ^Skipped
+"O'tkazib yuborildi: "
+# ^CopyDetails
+Tafsilotlardan nusxa olish
+# ^LogInstall
+O'rnatish jurnalini yozish
+# byte
+B
+# kilo
+ K
+# mega
+ M
+# giga
+ G

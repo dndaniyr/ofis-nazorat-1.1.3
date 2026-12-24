@@ -1,0 +1,18 @@
+Ofis Nazorat - MIT litsenziyasi. U quyidagi ochiq komponentlardan foydalanadi:
+Ofis Nazorat is MIT licensed. It uses these open components:
+
+- D-FINE (Objects365) - Apache 2.0 - github.com/Peterande/D-FINE (ONNX: huggingface.co/onnx-community)
+- YuNet - MIT - github.com/opencv/opencv_zoo
+- SFace - Apache 2.0 - github.com/opencv/opencv_zoo
+- CLIP ViT-B/32 - MIT - github.com/openai/CLIP (ONNX: huggingface.co/Xenova/clip-vit-base-patch32)
+- OpenCV - Apache 2.0; FFmpeg - LGPL 2.1
+- ONNX Runtime - MIT; DirectML - Microsoft litsenziyasi / Microsoft license
+- Qt / PySide6 - LGPL 3 - qt.io
+- Python - PSF; NumPy - BSD; Protocol Buffers - BSD; openpyxl - MIT
+- core/onnx_ml_pb2.py: ONNX formatidan yaratilgan / generated from the ONNX format - Apache 2.0 - github.com/onnx/onnx
+- NSIS (o'rnatuvchi / installer; packaging/lang) - zlib/libpng - nsis.sourceforge.io
+- Onest, JetBrains Mono - SIL OFL 1.1 (assets/fonts/OFL.txt)
+- assets/sinov.jpg va docs/ rasmlari: Intel "Sample Videos" to'plamidagi classroom.mp4 dan olingan kadr, CC BY 4.0,
+  o'lchami o'zgartirilgan, docs/ da dastur ramkalari chizilgan /
+  a frame from classroom.mp4 of Intel's "Sample Videos", CC BY 4.0, resized; in docs/ with the app's overlay -
+  github.com/intel-iot-devkit/sample-videos
